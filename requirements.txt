@@ -1,0 +1,6 @@
+ollama
+openai-whisper
+diffusers
+torch
+fastapi
+uvicorn
