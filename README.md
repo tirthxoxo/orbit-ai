@@ -47,3 +47,16 @@ Package ID: `com.tirthdarji.orbitai` · Privacy policy: https://tirthxoxo.github
 ## Author
 Tirth Darji — [github.com/tirthxoxo](https://github.com/tirthxoxo) · https://tirthxoxo.github.io
 © 2026 Darji Tirthkumar Ketankumar
+
+## Languages & architecture
+- **HTML/CSS/JavaScript** — premium landing + app frontend (live)
+- **Python** — `backend/server.py` real API: intent router, scam check, letter generator, khata CRUD
+- **SQL (SQLite)** — `backend/schema.sql` khata + reminders tables
+- **TypeScript** — `src/api-client.ts` typed client with graceful offline fallback
+- **Kotlin** — Android Capacitor app (`android-app/`)
+
+### Run backend
+```bash
+python3 backend/server.py        # http://localhost:8000/health
+cd backend && python3 -m unittest test_backend -v
+```
