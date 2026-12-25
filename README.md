@@ -3,7 +3,7 @@
 ## 🚀 Live Demo
 https://tirthxoxo.github.io/orbit/
 
-![Orbit AI premium landing](docs/screenshot.svg)
+![Orbit AI premium landing](https://tirthxoxo.github.io/screenshots/orbit-ai.svg)
 
 **Live demo:** https://tirthxoxo.github.io/orbit/ · **Launch app:** https://tirthxoxo.github.io/orbit/app.html
 
